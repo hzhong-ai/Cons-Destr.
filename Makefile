@@ -1,6 +1,8 @@
 test: a.o main.o
-	gcc a.o main.o -o test
+	g++ a.o main.o -o test
 a.o: a.h a.cc
-	gcc -c a.cc
+	g++ -c a.cc
 main.o: main.cc a.h
-	gcc -c main.cc
+	g++ -c main.cc
+clean:
+	rm *.o test
