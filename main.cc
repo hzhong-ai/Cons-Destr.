@@ -1,8 +1,10 @@
 #include "a.h"
+#include "b.h"
+
 void test(A *a){
   a->foo();
 }
 int main(){
-  A a;
-  test(&a);
+  B b;
+  test(&b);
 }
