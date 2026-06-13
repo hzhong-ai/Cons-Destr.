@@ -2,6 +2,6 @@
 #define A_H
 class A{
   public:
-    void foo();
+    virtual void foo();
 };
 #endif

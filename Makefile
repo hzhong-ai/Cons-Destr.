@@ -1,5 +1,5 @@
 test: a.o b.o main.o
-	g++ a.o main.o -o test
+	g++ a.o b.o main.o -o test
 a.o: a.h a.cc
 	g++ -c a.cc
 b.o: b.h b.cc
