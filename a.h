@@ -3,7 +3,7 @@
 class A{
   public:
     A();
-    ~A();
+    virtual ~A();
     virtual void foo();
 };
 #endif
