@@ -5,6 +5,8 @@
 
 class B: public A{
   public:
+    B();
+    ~B();
     void foo();
 };
 #endif
